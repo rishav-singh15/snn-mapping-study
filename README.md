@@ -15,14 +15,13 @@ This study measures how much each choice contributes, using spiking neural netwo
 
 1. **The full pipeline beat the naive one in every model tested:** 138 of 138 patient-specific seizure models (15 to 79 % lower cost), 6 of 6 pooled seizure models and 9 of 9 motor imagery models (27 to 61 %).
 2. **On seizure networks, most of the gain comes from placement.** Partitioning adds a consistent gain only on large pruned networks (median +9.3 %, positive in 23 of 23 patients).
-3. **On motor imagery networks, partitioning helps at every size**, including dense networks (+15 to +31 %). So "partitioning needs sparsity" is not a general rule.
-4. **The gain depends on what traffic is counted.** In motor imagery, some assumptions about how input reaches the chip remove the gain or reverse it.
+3. **On motor imagery networks, partitioning adds 15 to 31 %, but a much simpler rule does almost as well.** Keeping each layer on as few cores as possible, without using the hypergraph at all, recovers 95 to 100 % of that gain on the dense networks.
+4. **Hypergraph partitioning is most useful on large, 90 % pruned networks.** Elsewhere it did not reliably beat the simple rule, even on 50 % sparse networks.
+5. **The gain depends on what traffic is counted.** In motor imagery, some assumptions about how input reaches the chip remove the gain or reverse it.
 
 "Cost" means the **energy-latency product (ELP)**. Lower is better.
 
-### Open question
-
-Why do the two tasks disagree? One possible reason is layer size. Most seizure layers are multiples of 32, the core size used here, so filling cores in order already keeps layers apart. The first motor imagery layers have 44, 88 or 176 units, so in-order filling cuts later layers in the wrong places and spreads them over extra cores. If that is the reason, partitioning is mostly repairing a bad cut on dense networks. Notebook 12 is set up to test this, with its pass and fail rules fixed in advance. **Its results are not included yet.**
+**In practice:** optimise placement first, keep layers on as few cores as possible, and try hypergraph partitioning when the network is large and very sparse.
 
 ## How it works
 
@@ -110,6 +109,39 @@ The screen asks whether D beats B by more than the sum of their standard deviati
 
 Chance is 25 %. Accuracy is optimistic: it uses one random 80/20 split that mixes subjects and sessions, with no separate test set.
 
+## Why the two tasks disagreed
+
+Partitioning seemed useless on dense seizure networks but useful on dense motor imagery networks. Notebook 12 tests one explanation: **how layer sizes line up with the cores**.
+
+With 32 neurons per core, most seizure layers (64, 128, 64, 32) fill whole cores. Motor imagery layers start with 44, 88 or 176 units, so filling cores in order cuts later layers in the wrong places. They spread over extra cores, and every sender must message those cores too.
+
+The test adds pipeline **E**, a layer-aware cut that uses only layer sizes, with the same placement search as B and D. The pass and fail rules were written before the run.
+
+<p align="center">
+  <img src="images/core_size_layer_aware.png" width="750"><br>
+  <em>Gain over the naive cut at 32 neurons per core. On motor imagery, the simple cut (orange) nearly matches hypergraph partitioning (blue).</em>
+</p>
+
+| Test | Result |
+|---|---|
+| 1. Does the simple cut recover the partitioning gain on dense motor imagery networks? | **Supported:** 100 % (S), 95 % (M) and 99 % (L) |
+| 2. Over nine core sizes (16 to 64), does partitioning do better on dense networks when the naive cut creates extra cores? | **Supported:** median +15.9 % vs -1.9 % (motor imagery) and -5.0 % vs -13.2 % (seizure) |
+
+Test 2 shows a pattern, not a proof, because core size also changes the number of cores. For seizure, partitioning was still worse than the naive cut at the median, only less so.
+
+The third comparison asks whether hypergraph partitioning (D) beats the simple cut (E), over all nine core sizes:
+
+| Networks | Cases | Hypergraph better | Unclear | Simple cut better | Median gain, D vs E |
+|---|---|---|---|---|---|
+| Motor imagery, dense | 27 | 4 | 18 | 5 | 0.0 % |
+| Motor imagery, 50 % sparse | 54 | 16 | 22 | 16 | +0.7 % |
+| Seizure, dense | 27 | 6 | 7 | 14 | -9.0 % |
+| Seizure, 90 % sparse | 18 | 7 | 5 | 6 | +2.8 % |
+
+The cases are the same networks at different core sizes, so they are not independent.
+
+**The large pruned result still stands.** For the seizure layer sizes at 32 neurons per core, the simple cut and the naive cut are the same. So the +9.3 % median gain over 23 patients is also a gain over the simple cut.
+
 ## Do the gains survive more realistic checks?
 
 ### Seizure models (patient chb01 only)
@@ -145,6 +177,7 @@ The mapper does not optimise for this traffic. Input delivery was not modelled f
 - Placement only swaps occupied cells. For some core counts, switching to the Hilbert curve also changes the layout shape.
 - Each model was trained with one seed. Many patients have few seizure windows, so their AUC is noisy.
 - The two case studies differ in network design, sparsity and training, so they are not a controlled comparison.
+- The core-size experiment uses seizure models from one patient (chb01) only, and the layer-aware cut has not been tested with the hardware checks.
 - The paper draft covers the seizure study only, and its wording on the replay and Verilog checks is stronger than the wording here. Where they differ, this README is the current version.
 
 ## Notebooks
@@ -162,13 +195,13 @@ The mapper does not optimise for this traffic. Input delivery was not modelled f
 | 09 | `09_seizure_all_patients_figures` | Check the totals and create the figures and tables |
 | 10 | `10_motor_imagery_training_and_mapping` | Train nine models and run the comparison |
 | 11 | `11_motor_imagery_hardware_checks` | Quantization, memory, replay, cycle-level simulation and input traffic |
-| 12 | `12_core_size_experiment` | Test the layer-size idea: nine core sizes and a simple layer-aware baseline (not run yet) |
+| 12 | `12_core_size_experiment` | Test the layer-size explanation: nine core sizes and a simple layer-aware baseline |
 
-**Short on time?** Read 05, 08 and 10.
+**Short on time?** Read 05, 08 and 12.
 
 ```
 .
-├── notebooks/         # 01 to 12; 01 to 11 have saved outputs
+├── notebooks/         # 01 to 12, with saved outputs
 ├── results/tables/    # result tables, including all 144 seizure models
 ├── images/            # figures
 ├── research draft/    # paper draft (PDF)
