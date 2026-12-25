@@ -5,6 +5,8 @@ data/
 *.npy
 *.npz
 *.csv
+!results/
+!results/**/*.csv
 
 # Colab / Jupyter
 .ipynb_checkpoints/
