@@ -8,4 +8,6 @@ snntorch>=0.7
 mne>=1.5
 moabb>=1.1
 numba>=0.59
+mtkahypar>=1.5
+pymetis>=2023.1
 jupyter
