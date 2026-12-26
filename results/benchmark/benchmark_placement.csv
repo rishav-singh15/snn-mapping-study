@@ -1,0 +1,13 @@
+partition,placer,median,p90,worst,seconds
+KaHyPar hyper,Hilbert + force,10.8153,22.5937,58.3121,0.0008
+KaHyPar hyper,Hilbert + swaps,8.3771,12.8651,42.8845,0.0079
+KaHyPar hyper,annealing,0.0,0.0072,3.1501,0.0092
+KaHyPar hyper,genetic,0.5155,4.2563,8.462,0.0291
+KaHyPar hyper,spectral,21.2156,27.7035,36.4372,0.0032
+KaHyPar hyper,spectral + force,7.1928,11.7056,18.8729,0.0036
+simple rule,Hilbert + force,7.6519,9.1233,12.5656,0.0008
+simple rule,Hilbert + swaps,6.0665,8.513,11.015,0.0079
+simple rule,annealing,0.0,0.0,3.5,0.0092
+simple rule,genetic,0.3119,4.2481,6.4588,0.0291
+simple rule,spectral,21.728,24.5236,31.8524,0.0032
+simple rule,spectral + force,11.4995,14.6186,19.5063,0.0035

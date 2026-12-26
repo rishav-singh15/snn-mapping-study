@@ -1,0 +1,33 @@
+comparison,sparsity,energy_gain,elp_gain,patients_better,patients,p_energy,p_elp,beats
+Q1 KaHyPar hyper vs simple rule,dense,-0.54208,0.1612,7,17,0.92651,0.32895,False
+Q1 KaHyPar hyper vs simple rule,75 %,6.70402,4.40407,17,17,6e-05,6e-05,True
+Q1 KaHyPar hyper vs simple rule,90 %,27.59737,28.0478,17,17,6e-05,6e-05,True
+Q1 KaHyPar hyper vs simple rule,95 %,53.18538,51.70542,17,17,6e-05,6e-05,True
+"Q2 hop-aware loop vs KaHyPar hyper, best of 5",dense,16.47647,28.84839,17,17,6e-05,6e-05,True
+"Q2 hop-aware loop vs KaHyPar hyper, best of 5",75 %,16.45105,31.16166,17,17,6e-05,6e-05,True
+"Q2 hop-aware loop vs KaHyPar hyper, best of 5",90 %,12.98124,25.62719,17,17,6e-05,6e-05,True
+"Q2 hop-aware loop vs KaHyPar hyper, best of 5",95 %,8.22522,22.90259,17,17,6e-05,6e-05,True
+"Q3 hop-aware loop vs KaHyPar layout, best of 5",dense,35.21684,48.53437,17,17,6e-05,6e-05,True
+"Q3 hop-aware loop vs KaHyPar layout, best of 5",75 %,14.27101,24.17721,17,17,6e-05,6e-05,True
+"Q3 hop-aware loop vs KaHyPar layout, best of 5",90 %,15.46108,24.08673,17,17,6e-05,6e-05,True
+"Q3 hop-aware loop vs KaHyPar layout, best of 5",95 %,12.88227,17.53692,17,17,6e-05,6e-05,True
+Q4a hop-aware loop vs EdgeMap style,dense,17.12556,31.61801,17,17,6e-05,6e-05,True
+Q4a hop-aware loop vs EdgeMap style,75 %,22.76254,35.91298,17,17,6e-05,6e-05,True
+Q4a hop-aware loop vs EdgeMap style,90 %,36.81634,46.79002,17,17,6e-05,6e-05,True
+Q4a hop-aware loop vs EdgeMap style,95 %,63.18363,74.7564,17,17,6e-05,6e-05,True
+Q4b hop-aware loop vs overlap paper style,dense,24.9912,44.09841,17,17,6e-05,6e-05,True
+Q4b hop-aware loop vs overlap paper style,75 %,27.94607,45.18323,17,17,6e-05,6e-05,True
+Q4b hop-aware loop vs overlap paper style,90 %,35.49008,49.20235,17,17,6e-05,6e-05,True
+Q4b hop-aware loop vs overlap paper style,95 %,53.20906,62.14948,17,17,6e-05,6e-05,True
+Q5 hop-aware loop vs loop without distances,dense,14.28692,26.78884,17,17,6e-05,6e-05,True
+Q5 hop-aware loop vs loop without distances,75 %,15.20778,29.854,17,17,6e-05,6e-05,True
+Q5 hop-aware loop vs loop without distances,90 %,9.92287,22.52632,17,17,6e-05,6e-05,True
+Q5 hop-aware loop vs loop without distances,95 %,7.44492,22.2476,17,17,6e-05,6e-05,True
+Q6 hop-aware loop vs automatic pick of the others,dense,14.28692,26.78884,17,17,6e-05,6e-05,True
+Q6 hop-aware loop vs automatic pick of the others,75 %,14.05699,24.49443,17,17,6e-05,6e-05,True
+Q6 hop-aware loop vs automatic pick of the others,90 %,12.50574,23.8934,17,17,6e-05,6e-05,True
+Q6 hop-aware loop vs automatic pick of the others,95 %,7.7904,17.88365,17,17,6e-05,6e-05,True
+Q7 send on change vs every step (hop-aware loop),dense,7.17932,7.82042,17,17,6e-05,6e-05,True
+Q7 send on change vs every step (hop-aware loop),75 %,8.17773,8.71284,17,17,6e-05,6e-05,True
+Q7 send on change vs every step (hop-aware loop),90 %,9.60453,8.32782,17,17,6e-05,6e-05,True
+Q7 send on change vs every step (hop-aware loop),95 %,19.6682,10.3763,17,17,6e-05,6e-05,True
