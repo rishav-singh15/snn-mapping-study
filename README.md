@@ -13,16 +13,16 @@ This study measures how much each choice contributes, using spiking neural netwo
 
 ## Main findings
 
-1. **Hypergraph partitioning pays off on sparse networks, and the gain grows with sparsity.** On large seizure networks (23 patients, 3 training seeds), a proper hypergraph partitioner cut the modelled cost by a median of 9 % at 75 % sparsity, 36 % at 90 % and 65 % at 95 %, compared with a simple layer-aware rule. It was better in 23 of 23 patients at all three levels.
-2. **The pruned networks still work.** After short fine-tuning, mean test AUC stayed between 0.94 and 0.97, against 0.95 for the dense networks.
-3. **On dense or half-dense networks, a simple rule is nearly enough.** Keeping each layer on as few cores as possible gets most of the benefit. At 50 % sparsity, the hypergraph added nothing measurable.
-4. **The hypergraph beats a plain graph.** With the same tool and the same search, the hypergraph model won on 13 of 14 networks, with a median gain of 42 %.
-5. **The partitioning algorithm matters.** The greedy method first used in this project captured only about a third of the available gain on the 90 and 95 % sparse networks.
-6. **The gain depends on how input reaches the chip.** This has not been settled for the results above. See [Limitations](#limitations).
+1. **Placing neurons with real core distances in mind gave the lowest cost.** The *hop-aware loop* moves neurons between cores using the actual distances on the chip, places the cores again, and repeats. On 17 patients not used to tune it, it used 8 to 16 % less modelled energy than the best of five Mt-KaHyPar runs, and was better for 17 of 17 patients at every sparsity level.
+2. **Hypergraph partitioning alone pays off on sparse networks, and the gain grows with sparsity.** Compared with a simple layer-aware rule, Mt-KaHyPar cut the cost by a median of 9 % at 75 % sparsity, 36 % at 90 % and 65 % at 95 % (23 patients, 3 training seeds). On dense or half-dense networks it added little.
+3. **The gain survives when input comes from outside the chip.** On the same 17 patients, the energy saved by Mt-KaHyPar at 75, 90 and 95 % sparsity goes from 9, 33 and 63 % with input on the chip to 7, 28 and 53 % with input from outside.
+4. **Sending EEG input only when it changes saves another 7 to 20 % energy.** No information is lost, but each core must remember the last input level.
+5. **The pruned networks still work.** After short fine-tuning, mean test AUC stayed between 0.94 and 0.97, against 0.95 for the dense networks.
+6. **The hypergraph beats a plain graph.** With the same tool and the same search, the hypergraph model won on 13 of 14 networks, with a median gain of 42 %.
 
-"Cost" means the **energy-latency product (ELP)**. Lower is better.
+"Cost" means the **energy-latency product (ELP)** unless energy is named. Lower is better.
 
-**In practice:** for dense networks, use the layer-aware rule and a good placement search. For networks with 75 % or more of their connections removed, use a real hypergraph partitioner.
+**In practice:** start from a layer-aware or hypergraph partition, then run the hop-aware loop. It takes about 3 seconds per network on a 2-core Colab CPU.
 
 ## How it works
 
@@ -53,7 +53,7 @@ Four pipelines separate the two effects:
 
 A message travelling `d` hops costs `d(E_R + E_T) + E_R` energy and `d(L_R + L_T) + L_R` time, with E_R = 1.7 pJ, E_T = 3.5 pJ, L_R = 2.1 ns and L_T = 5.3 ns. Cores hold at most 32 neurons. B and D are averaged over 5 placement seeds with 1500 swaps each.
 
-These four pipelines were used first, in case studies 1 and 2. Stronger methods were added later and are compared in [Stronger baselines](#stronger-baselines).
+These four pipelines were used first, in case studies 1 and 2. Stronger methods were added later and are compared in [Stronger baselines](#stronger-baselines) and [Full mapping benchmark](#full-mapping-benchmark).
 
 ## Case study 1: seizure detection
 
@@ -206,9 +206,53 @@ Gains are medians. In the first column, every level except 50 % passes the rule 
 - **The earlier 90 % result holds** after fine-tuning: +11.8 % for the greedy method, positive in 23 of 23 patients and at the median for all three seeds.
 - **How a network is made sparse may matter.** The chb01 large network with *random* 90 % sparse connections (notebook 05) gained only 14 % with Mt-KaHyPar. This is one network and not a controlled test.
 
+## Full mapping benchmark
+
+Notebook 15 compares complete mappers, each with its own partitioning and placement. Settings were chosen on patients chb01 to chb06, and only the **other 17 patients** are reported. The rules were fixed before the run.
+
+Input now arrives **from outside**, at one corner of the chip, with one event per channel at every time step.
+
+**Median energy saved compared with the layer-aware rule** (positive is better):
+
+| Mapper | Dense | 75 % | 90 % | 95 % |
+|---|---|---|---|---|
+| EdgeMap style * | -2 % | -3 % | 0 % | -9 % |
+| Overlap paper style * | -11 % | -9 % | +2 % | +12 % |
+| Mt-KaHyPar, plain graph | -101 % | -93 % | -45 % | +13 % |
+| Greedy overlap | 0 % | +2 % | +10 % | +19 % |
+| Greedy overlap + repair | 0 % | +5 % | +23 % | +43 % |
+| Mt-KaHyPar, layout-aware, best of 5 | -28 % | +10 % | +25 % | +52 % |
+| Mt-KaHyPar, hypergraph, best of 5 | -1 % | +7 % | +28 % | +53 % |
+| Best of all the above, picked per network | +2 % | +10 % | +28 % | +54 % |
+| Loop without distances (control) | +2 % | +8 % | +30 % | +54 % |
+| **Hop-aware loop** | **+16 %** | **+23 %** | **+37 %** | **+59 %** |
+
+\* Our own versions, written from the papers. EdgeMap has no public code and its paper leaves out some settings, so these rows say nothing certain about the original tools.
+
+<p align="center">
+  <img src="images/mapping_benchmark.png" width="900"><br>
+  <em>Left: energy saved over the simple rule, one dot per patient. Right: the loop and send on change, separately and together.</em>
+</p>
+
+A win needs a median gain of at least 2 % and a Holm-corrected Wilcoxon p < 0.05, for **both** energy and ELP. The hop-aware loop won against every method tested this way, at all four levels, with 17 of 17 patients better each time:
+
+| Hop-aware loop compared with | Energy gain, dense / 75 / 90 / 95 % | ELP gain, dense / 75 / 90 / 95 % |
+|---|---|---|
+| Mt-KaHyPar hypergraph, best of 5 | 16 / 16 / 13 / 8 % | 29 / 31 / 26 / 23 % |
+| Mt-KaHyPar layout-aware, best of 5 | 35 / 14 / 15 / 13 % | 49 / 24 / 24 / 18 % |
+| Best of all others, picked per network | 14 / 14 / 13 / 8 % | 27 / 24 / 24 / 18 % |
+| The same loop without distances | 14 / 15 / 10 / 7 % | 27 / 30 / 23 / 22 % |
+
+- **Why it works:** most methods only reduce the *number* of messages between cores. The loop also reduces how *far* they travel. The control row shows that the distances matter, not just the extra search.
+- **Is it new?** The parts are known: local moves, annealing, and optimising partitioning and placement together. The contribution here is the fair comparison, not a claim to a new class of algorithm.
+- **Fairness:** the loop directly minimises the cost that is reported. Mt-KaHyPar uses related goals: fewer messages, or, in its layout-aware mode, shorter routing trees. That mode was also free to use all 16 cores, while the others use 12.
+- **Second check:** on the 14 older networks, which include motor imagery, the loop used less energy than the best of the others on 13 and tied on 1.
+- **Send on change:** the EEG level changes at 17 % of time steps (median; 4 to 40 % across patients). Sending only changes saved a further 7, 8, 10 and 20 % energy at the four levels. Together with the loop, the saving over the simple rule is 23, 29, 43 and 69 %.
+- **Placement methods:** annealing was best again. For the same partition, the median extra energy over the best layout found was 0.3 to 0.5 % for a genetic search, 6 to 8 % for Hilbert + swaps, 7 to 12 % for spectral + force-directed, and 21 to 22 % for spectral alone.
+
 ## Do the gains survive more realistic checks?
 
-These checks were run on the original pipelines (A and D), not on Mt-KaHyPar.
+These checks were run on the original pipelines (A and D), not on Mt-KaHyPar or the hop-aware loop.
 
 ### Seizure models (patient chb01 only)
 
@@ -233,14 +277,15 @@ These checks were run on the original pipelines (A and D), not on Mt-KaHyPar.
 | One packet per unit, best single port | -23 to +9 % |
 | One packet per unit, fixed corner port | -70 to -4 % |
 
-The mapper does not optimise for this traffic. Input delivery was not modelled for the seizure networks, so the same risk applies there.
+The mapper does not optimise for this traffic. For the seizure networks, input from outside was tested later, in the [full mapping benchmark](#full-mapping-benchmark). There the gains hold.
 
 ## Limitations
 
 - All energy and latency values are modelled, using small 32-neuron cores chosen for this study.
-- **Input neurons count as neurons on the chip.** A partitioner can then place an input next to its targets for free. If input arrives from outside the chip, part of the gain disappears. On one network (chb01, medium, random 90 % sparse), Mt-KaHyPar cut messages between cores by 56 %, but only by about 28 % when all input messages were counted as external. This has not been checked for the sparsity sweep yet.
-- Mt-KaHyPar and METIS are standard partitioning tools. Complete SNN mapping tools, such as SpiNeMap, SNEAP and EdgeMap, were not run, so nothing here is claimed to beat them.
-- The sparsity sweep covers one network size, one task and one core size.
+- **Input.** Except in notebook 15, input neurons count as neurons on the chip, which makes the gains look larger. Notebook 15 brings input in from outside, through one corner port only.
+- **Send on change** needs a small memory in each receiving core for the last level of each channel. Its cost is not included.
+- **EdgeMap and the overlap paper's pipeline are our own versions.** SpiNeMap and SNEAP were not run. The results show better mappings than the methods tested here, on these networks. They do not show a win over the state of the art.
+- The sparsity sweep and the mapping benchmark use one network size and one core size. Motor imagery appears in the benchmark only as a check with input on the chip. Mt-KaHyPar's layout-aware mode was too slow for the three largest of those networks.
 - The greedy partitioner is a simple version of the published overlap method. For all methods, axon and synapse limits are checked afterwards, not enforced.
 - Placement only swaps occupied cells. For some core counts, switching to the Hilbert curve also changes the layout shape.
 - Outside the sparsity sweep, each model was trained with one seed. Many patients have few seizure windows, so their AUC is noisy.
@@ -266,15 +311,19 @@ The mapper does not optimise for this traffic. Input delivery was not modelled f
 | 12 | `12_core_size_experiment` | Test the layer-size explanation: nine core sizes and a simple layer-aware baseline |
 | 13 | `13_baseline_comparison` | Compare seven partitioning and six placement methods |
 | 14 | `14_sparsity_sweep` | Train, prune and fine-tune large networks at four sparsity levels, then map them |
+| 15 | `15_mapping_benchmark` | Compare complete mappers, the hop-aware loop and send on change, with input from outside the chip |
 
-**Short on time?** Read 13 and 14.
+**Short on time?** Read 14 and 15.
 
 ```
 .
-├── notebooks/         # 01 to 14, with saved outputs
+├── notebooks/         # 01 to 15, with saved outputs
 ├── results/
 │   ├── tables/        # all 144 seizure models
-│   └── core_size/     # notebook 12
+│   ├── core_size/     # notebook 12
+│   ├── baselines/     # notebook 13
+│   ├── sparsity/      # notebook 14
+│   └── benchmark/     # notebook 15
 ├── images/            # figures
 ├── research draft/    # paper draft (PDF)
 ├── requirements.txt
@@ -295,7 +344,7 @@ sudo apt-get install iverilog yosys    # only for notebooks 06 and 11
 - They were written for **Google Colab with a GPU** and use fixed Google Drive paths, so change the paths first.
 - Seizure data: [CHB-MIT on PhysioNet](https://physionet.org/content/chbmit/1.0.0/). Motor imagery data is downloaded through MOABB.
 - Datasets and trained models are not stored here.
-- Order matters: 06 needs the outputs of 05, 08 needs 07, 09 needs 08, 11 needs 10, 12 and 13 need 05 and 10, and 14 needs 07 and 08. Notebooks 12 and 13 run on a CPU.
+- Order matters: 06 needs the outputs of 05, 08 needs 07, 09 needs 08, 11 needs 10, 12 and 13 need 05 and 10, 14 needs 07 and 08, and 15 needs 05, 07, 10 and 14. Notebooks 12, 13 and 15 run on a CPU.
 
 ## How the project got here
 
@@ -304,9 +353,9 @@ It began as a copy of a wearable seizure detector. Grouping EEG channels with hy
 ## References
 
 - M. Ronzani and C. Silvano, *A case for hypergraphs to model and map SNNs on neuromorphic hardware*, arXiv:2601.16118, 2026. Source of the hypergraph model and cost constants.
+- J. Xue et al., *EdgeMap: an optimized mapping toolchain for spiking neural network in edge computing*, Sensors 23(14):6548, 2023. Basis of the "EdgeMap style" mapper.
 - P. Busia et al., *Wearable epilepsy seizure detection on FPGA with spiking neural networks*, IEEE TBCAS, 2025. Source of the seizure encoder and the 64-8-1 network.
-
-- [Mt-KaHyPar](https://github.com/kahypar/mt-kahypar), the hypergraph and graph partitioner used in notebooks 13 and 14.
+- [Mt-KaHyPar](https://github.com/kahypar/mt-kahypar), the hypergraph and graph partitioner used in notebooks 13 to 15.
 - [METIS](https://github.com/KarypisLab/METIS), the graph partitioner used in notebook 13.
 
 The full list for the seizure study is in the paper draft.

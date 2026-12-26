@@ -1,0 +1,589 @@
+model,task,key,dense,partitioner,placer,elp,std,messages,cores,max_axons,max_synapses
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar graph,Hilbert,131488.9911,0.0,358.2893,20,560,7072
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar graph,Hilbert + swaps,102174.5146,14.3296,358.2893,20,560,7072
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar graph,annealing,102029.1013,1750.859,358.2893,20,560,7072
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar graph,long annealing,97483.3082,889.3074,358.2893,20,560,7072
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar graph,random best,244131.6584,21814.008,358.2893,20,560,7072
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar graph,row,184977.6463,0.0,358.2893,20,560,7072
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar hyper,Hilbert,92084.5003,0.0,200.6485,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar hyper,Hilbert + swaps,54267.2565,279.4249,200.6485,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar hyper,annealing,52947.7234,1142.2094,200.6485,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar hyper,long annealing,49963.7661,256.9609,200.6485,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar hyper,random best,133188.7011,3511.5085,200.6485,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,KaHyPar hyper,row,115494.0858,0.0,200.6485,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,METIS graph,Hilbert,262638.9977,0.0,534.9943,20,624,6880
+motor/L_dense_s42,motor imagery,L_dense_s42,True,METIS graph,Hilbert + swaps,165161.7962,2990.2272,534.9943,20,624,6880
+motor/L_dense_s42,motor imagery,L_dense_s42,True,METIS graph,annealing,160161.761,2508.5761,534.9943,20,624,6880
+motor/L_dense_s42,motor imagery,L_dense_s42,True,METIS graph,long annealing,152526.9761,957.4506,534.9943,20,624,6880
+motor/L_dense_s42,motor imagery,L_dense_s42,True,METIS graph,random best,394193.5349,10787.6171,534.9943,20,624,6880
+motor/L_dense_s42,motor imagery,L_dense_s42,True,METIS graph,row,353965.6465,0.0,534.9943,20,624,6880
+motor/L_dense_s42,motor imagery,L_dense_s42,True,greedy overlap,Hilbert,83099.5452,0.0,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,greedy overlap,Hilbert + swaps,52607.9713,1860.4781,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,greedy overlap,annealing,53714.4497,2607.0221,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,greedy overlap,long annealing,48534.6352,569.5792,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,greedy overlap,random best,128979.8823,6437.7977,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,greedy overlap,row,102366.2159,0.0,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,layer-aware,Hilbert,92305.2032,0.0,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,layer-aware,Hilbert + swaps,52733.2955,1913.6076,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,layer-aware,annealing,53178.2966,1376.4577,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,layer-aware,long annealing,48941.7062,683.9349,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,layer-aware,random best,134532.6782,8585.6148,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,layer-aware,row,112567.6421,0.0,191.2255,20,256,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,naive,Hilbert,86454.0918,0.0,229.6947,20,432,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,naive,Hilbert + swaps,61743.5586,301.6463,229.6947,20,432,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,naive,annealing,62916.5183,1073.8454,229.6947,20,432,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,naive,long annealing,58270.7385,482.4506,229.6947,20,432,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,naive,random best,159037.4297,8439.0478,229.6947,20,432,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,naive,row,133392.8081,0.0,229.6947,20,432,8192
+motor/L_dense_s42,motor imagery,L_dense_s42,True,random,Hilbert,432075.4702,14189.2245,963.9948,20,624,5456
+motor/L_dense_s42,motor imagery,L_dense_s42,True,random,Hilbert + swaps,408347.2061,13504.7446,963.9948,20,624,5456
+motor/L_dense_s42,motor imagery,L_dense_s42,True,random,annealing,374895.1116,9990.1193,963.9948,20,624,5456
+motor/L_dense_s42,motor imagery,L_dense_s42,True,random,long annealing,367393.7893,12277.6928,963.9948,20,624,5456
+motor/L_dense_s42,motor imagery,L_dense_s42,True,random,random best,720106.0351,37963.809,963.9948,20,624,5456
+motor/L_dense_s42,motor imagery,L_dense_s42,True,random,row,545318.9095,17468.0521,963.9948,20,624,5456
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar graph,Hilbert,151081.9945,0.0,406.2944,20,556,3576
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar graph,Hilbert + swaps,124225.7601,9.3926,406.2944,20,556,3576
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar graph,annealing,120639.8753,1550.9514,406.2944,20,556,3576
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar graph,long annealing,116225.5649,313.9562,406.2944,20,556,3576
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar graph,random best,290837.1637,12830.4,406.2944,20,556,3576
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar graph,row,237376.7284,0.0,406.2944,20,556,3576
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar hyper,Hilbert,71344.8708,0.0,207.2668,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar hyper,Hilbert + swaps,59468.5545,271.3281,207.2668,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar hyper,annealing,58275.1728,1270.9598,207.2668,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar hyper,long annealing,54637.2207,372.3174,207.2668,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar hyper,random best,137142.9665,7180.7686,207.2668,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,KaHyPar hyper,row,123557.7129,0.0,207.2668,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,METIS graph,Hilbert,318105.943,0.0,710.1414,20,544,2968
+motor/L_post_s42,motor imagery,L_post_s42,False,METIS graph,Hilbert + swaps,288157.5154,438.3571,710.1414,20,544,2968
+motor/L_post_s42,motor imagery,L_post_s42,False,METIS graph,annealing,268577.571,2509.8085,710.1414,20,544,2968
+motor/L_post_s42,motor imagery,L_post_s42,False,METIS graph,long annealing,259901.6735,272.4114,710.1414,20,544,2968
+motor/L_post_s42,motor imagery,L_post_s42,False,METIS graph,random best,540967.2541,16811.8735,710.1414,20,544,2968
+motor/L_post_s42,motor imagery,L_post_s42,False,METIS graph,row,397071.6439,0.0,710.1414,20,544,2968
+motor/L_post_s42,motor imagery,L_post_s42,False,greedy overlap,Hilbert,82287.852,0.0,197.4793,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,greedy overlap,Hilbert + swaps,55753.0431,1505.7941,197.4793,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,greedy overlap,annealing,53021.6257,1626.0981,197.4793,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,greedy overlap,long annealing,49278.5737,540.5238,197.4793,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,greedy overlap,random best,139335.0584,6609.1817,197.4793,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,greedy overlap,row,106663.5555,0.0,197.4793,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,layer-aware,Hilbert,96482.3338,0.0,199.2253,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,layer-aware,Hilbert + swaps,55999.6036,2103.7636,199.2253,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,layer-aware,annealing,55290.4868,1677.8569,199.2253,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,layer-aware,long annealing,51321.2506,928.7733,199.2253,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,layer-aware,random best,141375.0387,8877.5259,199.2253,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,layer-aware,row,116864.9487,0.0,199.2253,20,256,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,naive,Hilbert,91178.0914,0.0,239.2691,20,432,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,naive,Hilbert + swaps,65417.6982,238.0833,239.2691,20,432,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,naive,annealing,65521.1648,1770.9899,239.2691,20,432,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,naive,long annealing,61053.8882,435.3046,239.2691,20,432,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,naive,random best,168270.7805,7412.585,239.2691,20,432,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,naive,row,138486.7167,0.0,239.2691,20,432,4096
+motor/L_post_s42,motor imagery,L_post_s42,False,random,Hilbert,391392.8907,8114.2566,883.1363,20,614,2728
+motor/L_post_s42,motor imagery,L_post_s42,False,random,Hilbert + swaps,370665.2669,9893.0242,883.1363,20,614,2728
+motor/L_post_s42,motor imagery,L_post_s42,False,random,annealing,339406.7873,7860.2538,883.1363,20,614,2728
+motor/L_post_s42,motor imagery,L_post_s42,False,random,long annealing,333716.0857,9001.6283,883.1363,20,614,2728
+motor/L_post_s42,motor imagery,L_post_s42,False,random,random best,661857.7268,33583.8382,883.1363,20,614,2728
+motor/L_post_s42,motor imagery,L_post_s42,False,random,row,500692.7021,12782.8366,883.1363,20,614,2728
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar graph,Hilbert,145273.3877,0.0,413.5141,20,558,3776
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar graph,Hilbert + swaps,129364.6809,356.6065,413.5141,20,558,3776
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar graph,annealing,124425.1585,2540.9128,413.5141,20,558,3776
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar graph,long annealing,118024.9098,134.4498,413.5141,20,558,3776
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar graph,random best,288050.0014,18807.7891,413.5141,20,558,3776
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar graph,row,219976.6999,0.0,413.5141,20,558,3776
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar hyper,Hilbert,62125.2371,0.0,220.957,20,403,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar hyper,Hilbert + swaps,54252.2204,115.689,220.957,20,403,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar hyper,annealing,53897.1475,1910.0554,220.957,20,403,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar hyper,long annealing,49651.7374,402.8623,220.957,20,403,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar hyper,random best,140400.7486,9888.1768,220.957,20,403,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,KaHyPar hyper,row,107049.7723,0.0,220.957,20,403,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,METIS graph,Hilbert,329142.306,0.0,701.1304,20,599,2928
+motor/L_pre_s42,motor imagery,L_pre_s42,False,METIS graph,Hilbert + swaps,264678.042,1583.3813,701.1304,20,599,2928
+motor/L_pre_s42,motor imagery,L_pre_s42,False,METIS graph,annealing,251216.7276,2785.9091,701.1304,20,599,2928
+motor/L_pre_s42,motor imagery,L_pre_s42,False,METIS graph,long annealing,243389.9869,1176.5112,701.1304,20,599,2928
+motor/L_pre_s42,motor imagery,L_pre_s42,False,METIS graph,random best,531042.2996,15260.208,701.1304,20,599,2928
+motor/L_pre_s42,motor imagery,L_pre_s42,False,METIS graph,row,380425.2541,0.0,701.1304,20,599,2928
+motor/L_pre_s42,motor imagery,L_pre_s42,False,greedy overlap,Hilbert,80591.584,0.0,203.5003,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,greedy overlap,Hilbert + swaps,57159.3201,2115.786,203.5003,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,greedy overlap,annealing,55246.3163,1497.8314,203.5003,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,greedy overlap,long annealing,52058.6744,320.8146,203.5003,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,greedy overlap,random best,129567.2599,10721.5998,203.5003,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,greedy overlap,row,129695.5255,0.0,203.5003,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,layer-aware,Hilbert,97259.5782,0.0,204.4318,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,layer-aware,Hilbert + swaps,57940.6355,2432.9445,204.4318,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,layer-aware,annealing,56596.8289,1098.5723,204.4318,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,layer-aware,long annealing,52291.4731,525.7374,204.4318,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,layer-aware,random best,142808.1606,8688.4543,204.4318,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,layer-aware,row,118934.6265,0.0,204.4318,20,256,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,naive,Hilbert,93485.6367,0.0,247.6316,20,432,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,naive,Hilbert + swaps,68423.6446,150.0954,247.6316,20,432,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,naive,annealing,66937.6319,2084.8021,247.6316,20,432,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,naive,long annealing,63112.6628,621.2468,247.6316,20,432,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,naive,random best,173325.9584,6746.3193,247.6316,20,432,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,naive,row,137271.598,0.0,247.6316,20,432,4096
+motor/L_pre_s42,motor imagery,L_pre_s42,False,random,Hilbert,420008.1159,10499.6628,939.1343,20,618,2728
+motor/L_pre_s42,motor imagery,L_pre_s42,False,random,Hilbert + swaps,390430.8037,11067.4504,939.1343,20,618,2728
+motor/L_pre_s42,motor imagery,L_pre_s42,False,random,annealing,359701.3817,6197.6931,939.1343,20,618,2728
+motor/L_pre_s42,motor imagery,L_pre_s42,False,random,long annealing,352642.6935,7266.9272,939.1343,20,618,2728
+motor/L_pre_s42,motor imagery,L_pre_s42,False,random,random best,701828.4567,38023.1433,939.1343,20,618,2728
+motor/L_pre_s42,motor imagery,L_pre_s42,False,random,row,527886.7663,8992.6774,939.1343,20,618,2728
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar graph,Hilbert,15389.6997,0.0,77.049,9,280,3496
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar graph,Hilbert + swaps,13970.9988,96.9971,77.049,9,280,3496
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar graph,annealing,13227.0332,83.4198,77.049,9,280,3496
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar graph,long annealing,13156.5561,0.0,77.049,9,280,3496
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar graph,random best,14793.2997,473.5388,77.049,9,280,3496
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar graph,row,19004.5867,0.0,77.049,9,280,3496
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar hyper,Hilbert,11687.6717,0.0,51.515,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar hyper,Hilbert + swaps,8199.6026,498.1071,51.515,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar hyper,annealing,7402.2135,118.585,51.515,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar hyper,long annealing,7304.6797,1.6015,51.515,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar hyper,random best,9278.5987,288.1705,51.515,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,KaHyPar hyper,row,14095.7405,0.0,51.515,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,METIS graph,Hilbert,25187.3519,0.0,124.6009,9,280,3336
+motor/M_dense_s42,motor imagery,M_dense_s42,True,METIS graph,Hilbert + swaps,21797.7036,458.3423,124.6009,9,280,3336
+motor/M_dense_s42,motor imagery,M_dense_s42,True,METIS graph,annealing,20577.057,231.3888,124.6009,9,280,3336
+motor/M_dense_s42,motor imagery,M_dense_s42,True,METIS graph,long annealing,20408.8556,0.0,124.6009,9,280,3336
+motor/M_dense_s42,motor imagery,M_dense_s42,True,METIS graph,random best,24332.6684,590.235,124.6009,9,280,3336
+motor/M_dense_s42,motor imagery,M_dense_s42,True,METIS graph,row,30603.1621,0.0,124.6009,9,280,3336
+motor/M_dense_s42,motor imagery,M_dense_s42,True,greedy overlap,Hilbert,15789.3255,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,greedy overlap,Hilbert + swaps,8232.1686,141.8695,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,greedy overlap,annealing,7535.2253,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,greedy overlap,long annealing,7535.2253,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,greedy overlap,random best,9644.3217,231.8719,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,greedy overlap,row,11578.4067,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,layer-aware,Hilbert,11608.0322,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,layer-aware,Hilbert + swaps,8315.6798,73.8321,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,layer-aware,annealing,7695.0271,119.6934,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,layer-aware,long annealing,7554.7751,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,layer-aware,random best,9131.8937,513.1532,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,layer-aware,row,13994.2759,0.0,53.5621,9,128,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,naive,Hilbert,12758.7626,0.0,60.2736,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,naive,Hilbert + swaps,9929.4564,365.6291,60.2736,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,naive,annealing,8856.2005,181.7027,60.2736,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,naive,long annealing,8765.3492,0.0,60.2736,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,naive,random best,11436.4394,461.5876,60.2736,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,naive,row,14749.5032,0.0,60.2736,9,216,4096
+motor/M_dense_s42,motor imagery,M_dense_s42,True,random,Hilbert,35744.4066,1958.2929,161.9734,9,280,2816
+motor/M_dense_s42,motor imagery,M_dense_s42,True,random,Hilbert + swaps,33059.2375,1109.43,161.9734,9,280,2816
+motor/M_dense_s42,motor imagery,M_dense_s42,True,random,annealing,30798.0965,907.6591,161.9734,9,280,2816
+motor/M_dense_s42,motor imagery,M_dense_s42,True,random,long annealing,30718.2208,940.4011,161.9734,9,280,2816
+motor/M_dense_s42,motor imagery,M_dense_s42,True,random,random best,33795.8721,1693.2865,161.9734,9,280,2816
+motor/M_dense_s42,motor imagery,M_dense_s42,True,random,row,39772.3799,2045.0824,161.9734,9,280,2816
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar graph,Hilbert,16043.2743,0.0,84.1435,9,280,1848
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar graph,Hilbert + swaps,15303.0375,103.9818,84.1435,9,280,1848
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar graph,annealing,14353.504,50.675,84.1435,9,280,1848
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar graph,long annealing,14328.0786,0.0,84.1435,9,280,1848
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar graph,random best,16010.6823,353.0751,84.1435,9,280,1848
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar graph,row,20057.73,0.0,84.1435,9,280,1848
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar hyper,Hilbert,11634.7548,0.0,49.5843,9,196,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar hyper,Hilbert + swaps,7604.576,312.7946,49.5843,9,196,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar hyper,annealing,7150.3991,94.7869,49.5843,9,196,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar hyper,long annealing,6995.6956,33.8479,49.5843,9,196,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar hyper,random best,8899.7056,187.6751,49.5843,9,196,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,KaHyPar hyper,row,12790.0176,0.0,49.5843,9,196,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,METIS graph,Hilbert,29957.1414,0.0,123.7725,9,278,1580
+motor/M_post_s42,motor imagery,M_post_s42,False,METIS graph,Hilbert + swaps,24049.3381,95.3191,123.7725,9,278,1580
+motor/M_post_s42,motor imagery,M_post_s42,False,METIS graph,annealing,22415.8005,17.6543,123.7725,9,278,1580
+motor/M_post_s42,motor imagery,M_post_s42,False,METIS graph,long annealing,22401.5671,0.0,123.7725,9,278,1580
+motor/M_post_s42,motor imagery,M_post_s42,False,METIS graph,random best,24960.2427,398.1207,123.7725,9,278,1580
+motor/M_post_s42,motor imagery,M_post_s42,False,METIS graph,row,31025.2325,0.0,123.7725,9,278,1580
+motor/M_post_s42,motor imagery,M_post_s42,False,greedy overlap,Hilbert,16099.8964,0.0,54.0989,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,greedy overlap,Hilbert + swaps,8199.8674,187.1611,54.0989,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,greedy overlap,annealing,7568.5501,109.1562,54.0989,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,greedy overlap,long annealing,7483.2977,3.4995,54.0989,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,greedy overlap,random best,9670.3905,137.996,54.0989,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,greedy overlap,row,11338.3889,0.0,54.0989,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,layer-aware,Hilbert,11894.8517,0.0,54.3824,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,layer-aware,Hilbert + swaps,8433.1726,129.522,54.3824,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,layer-aware,annealing,7706.9875,50.336,54.3824,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,layer-aware,long annealing,7680.0873,0.0,54.3824,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,layer-aware,random best,9286.9444,512.97,54.3824,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,layer-aware,row,14310.8713,0.0,54.3824,9,128,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,naive,Hilbert,13160.3991,0.0,61.3771,9,215,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,naive,Hilbert + swaps,9994.0002,163.4045,61.3771,9,215,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,naive,annealing,9041.1582,220.1176,61.3771,9,215,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,naive,long annealing,8931.0994,0.0,61.3771,9,215,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,naive,random best,11735.4308,527.0843,61.3771,9,215,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,naive,row,15144.1232,0.0,61.3771,9,215,2048
+motor/M_post_s42,motor imagery,M_post_s42,False,random,Hilbert,35690.6967,1684.5038,161.7134,9,280,1408
+motor/M_post_s42,motor imagery,M_post_s42,False,random,Hilbert + swaps,32792.4101,679.3806,161.7134,9,280,1408
+motor/M_post_s42,motor imagery,M_post_s42,False,random,annealing,30510.9606,707.7498,161.7134,9,280,1408
+motor/M_post_s42,motor imagery,M_post_s42,False,random,long annealing,30496.3671,681.5133,161.7134,9,280,1408
+motor/M_post_s42,motor imagery,M_post_s42,False,random,random best,33650.4257,1240.5324,161.7134,9,280,1408
+motor/M_post_s42,motor imagery,M_post_s42,False,random,row,39480.4585,1364.2095,161.7134,9,280,1408
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar graph,Hilbert,22835.4517,0.0,94.9105,9,280,1868
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar graph,Hilbert + swaps,16866.4235,274.2471,94.9105,9,280,1868
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar graph,annealing,15833.9308,0.0,94.9105,9,280,1868
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar graph,long annealing,15833.9308,0.0,94.9105,9,280,1868
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar graph,random best,17472.4835,438.0629,94.9105,9,280,1868
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar graph,row,26680.5164,0.0,94.9105,9,280,1868
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar hyper,Hilbert,11210.6538,0.0,56.4842,9,201,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar hyper,Hilbert + swaps,7613.6591,126.4766,56.4842,9,201,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar hyper,annealing,7399.9216,105.036,56.4842,9,201,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar hyper,long annealing,7314.2166,0.0,56.4842,9,201,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar hyper,random best,9020.0106,439.5135,56.4842,9,201,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,KaHyPar hyper,row,11514.5567,0.0,56.4842,9,201,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,METIS graph,Hilbert,35246.5705,0.0,146.7987,9,280,1644
+motor/M_pre_s42,motor imagery,M_pre_s42,False,METIS graph,Hilbert + swaps,29455.457,218.4458,146.7987,9,280,1644
+motor/M_pre_s42,motor imagery,M_pre_s42,False,METIS graph,annealing,27023.3855,0.0,146.7987,9,280,1644
+motor/M_pre_s42,motor imagery,M_pre_s42,False,METIS graph,long annealing,27023.3855,0.0,146.7987,9,280,1644
+motor/M_pre_s42,motor imagery,M_pre_s42,False,METIS graph,random best,30201.382,565.3768,146.7987,9,280,1644
+motor/M_pre_s42,motor imagery,M_pre_s42,False,METIS graph,row,36413.5192,0.0,146.7987,9,280,1644
+motor/M_pre_s42,motor imagery,M_pre_s42,False,greedy overlap,Hilbert,16386.3769,0.0,59.8322,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,greedy overlap,Hilbert + swaps,9426.3841,323.2455,59.8322,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,greedy overlap,annealing,8358.9508,117.8996,59.8322,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,greedy overlap,long annealing,8234.2729,0.0,59.8322,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,greedy overlap,random best,10704.1277,292.7972,59.8322,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,greedy overlap,row,12191.8255,0.0,59.8322,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,layer-aware,Hilbert,12737.4373,0.0,60.0309,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,layer-aware,Hilbert + swaps,9414.903,281.8706,60.0309,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,layer-aware,annealing,8674.7495,138.1009,60.0309,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,layer-aware,long annealing,8495.8905,0.0,60.0309,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,layer-aware,random best,10344.8089,596.9176,60.0309,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,layer-aware,row,15146.5105,0.0,60.0309,9,128,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,naive,Hilbert,14961.9467,0.0,71.3728,9,216,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,naive,Hilbert + swaps,11444.2019,140.2641,71.3728,9,216,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,naive,annealing,10584.2905,129.2214,71.3728,9,216,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,naive,long annealing,10479.6739,0.0,71.3728,9,216,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,naive,random best,13264.7018,599.7458,71.3728,9,216,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,naive,row,17538.5995,0.0,71.3728,9,216,2048
+motor/M_pre_s42,motor imagery,M_pre_s42,False,random,Hilbert,40875.7508,1761.0952,186.7444,9,280,1408
+motor/M_pre_s42,motor imagery,M_pre_s42,False,random,Hilbert + swaps,38539.4632,521.0605,186.7444,9,280,1408
+motor/M_pre_s42,motor imagery,M_pre_s42,False,random,annealing,35602.1756,542.0836,186.7444,9,280,1408
+motor/M_pre_s42,motor imagery,M_pre_s42,False,random,long annealing,35601.4316,541.4649,186.7444,9,280,1408
+motor/M_pre_s42,motor imagery,M_pre_s42,False,random,random best,38952.3048,787.1495,186.7444,9,280,1408
+motor/M_pre_s42,motor imagery,M_pre_s42,False,random,row,45860.1158,1555.5751,186.7444,9,280,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar graph,Hilbert,1217.2194,0.0,11.63,4,108,1268
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar graph,Hilbert + swaps,1144.4859,0.0,11.63,4,108,1268
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar graph,annealing,1144.4859,0.0,11.63,4,108,1268
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar graph,long annealing,1144.4859,0.0,11.63,4,108,1268
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar graph,random best,1144.4859,0.0,11.63,4,108,1268
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar graph,row,1144.4859,0.0,11.63,4,108,1268
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar hyper,Hilbert,900.1731,0.0,8.5262,4,108,1488
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar hyper,Hilbert + swaps,807.4411,0.0,8.5262,4,108,1488
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar hyper,annealing,807.4411,0.0,8.5262,4,108,1488
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar hyper,long annealing,807.4411,0.0,8.5262,4,108,1488
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar hyper,random best,807.4411,0.0,8.5262,4,108,1488
+motor/S_dense_s42,motor imagery,S_dense_s42,True,KaHyPar hyper,row,937.5401,0.0,8.5262,4,108,1488
+motor/S_dense_s42,motor imagery,S_dense_s42,True,METIS graph,Hilbert,1246.8912,0.0,12.3562,4,108,1048
+motor/S_dense_s42,motor imagery,S_dense_s42,True,METIS graph,Hilbert + swaps,1246.8912,0.0,12.3562,4,108,1048
+motor/S_dense_s42,motor imagery,S_dense_s42,True,METIS graph,annealing,1246.8912,0.0,12.3562,4,108,1048
+motor/S_dense_s42,motor imagery,S_dense_s42,True,METIS graph,long annealing,1246.8912,0.0,12.3562,4,108,1048
+motor/S_dense_s42,motor imagery,S_dense_s42,True,METIS graph,random best,1246.8912,0.0,12.3562,4,108,1048
+motor/S_dense_s42,motor imagery,S_dense_s42,True,METIS graph,row,1255.2085,0.0,12.3562,4,108,1048
+motor/S_dense_s42,motor imagery,S_dense_s42,True,greedy overlap,Hilbert,1680.1276,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,greedy overlap,Hilbert + swaps,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,greedy overlap,annealing,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,greedy overlap,long annealing,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,greedy overlap,random best,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,greedy overlap,row,1801.5312,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,layer-aware,Hilbert,1680.1276,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,layer-aware,Hilbert + swaps,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,layer-aware,annealing,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,layer-aware,long annealing,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,layer-aware,random best,909.7024,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,layer-aware,row,1801.5312,0.0,13.878,4,64,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,naive,Hilbert,1662.427,0.0,14.8639,4,108,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,naive,Hilbert + swaps,1298.3565,0.0,14.8639,4,108,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,naive,annealing,1298.3565,0.0,14.8639,4,108,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,naive,long annealing,1298.3565,0.0,14.8639,4,108,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,naive,random best,1298.3565,0.0,14.8639,4,108,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,naive,row,1298.3565,0.0,14.8639,4,108,1408
+motor/S_dense_s42,motor imagery,S_dense_s42,True,random,Hilbert,2658.1236,240.9056,25.2641,4,108,1096
+motor/S_dense_s42,motor imagery,S_dense_s42,True,random,Hilbert + swaps,2529.5183,287.9659,25.2641,4,108,1096
+motor/S_dense_s42,motor imagery,S_dense_s42,True,random,annealing,2529.5183,287.9659,25.2641,4,108,1096
+motor/S_dense_s42,motor imagery,S_dense_s42,True,random,long annealing,2529.5183,287.9659,25.2641,4,108,1096
+motor/S_dense_s42,motor imagery,S_dense_s42,True,random,random best,2529.5183,287.9659,25.2641,4,108,1096
+motor/S_dense_s42,motor imagery,S_dense_s42,True,random,row,2585.7043,327.353,25.2641,4,108,1096
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar graph,Hilbert,1333.7483,0.0,12.1758,4,108,740
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar graph,Hilbert + swaps,1179.9011,0.0,12.1758,4,108,740
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar graph,annealing,1179.9011,0.0,12.1758,4,108,740
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar graph,long annealing,1179.9011,0.0,12.1758,4,108,740
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar graph,random best,1179.9011,0.0,12.1758,4,108,740
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar graph,row,1179.9011,0.0,12.1758,4,108,740
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar hyper,Hilbert,920.6357,0.0,8.4842,4,108,872
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar hyper,Hilbert + swaps,823.6143,0.0,8.4842,4,108,872
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar hyper,annealing,823.6143,0.0,8.4842,4,108,872
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar hyper,long annealing,823.6143,0.0,8.4842,4,108,872
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar hyper,random best,823.6143,0.0,8.4842,4,108,872
+motor/S_post_s42,motor imagery,S_post_s42,False,KaHyPar hyper,row,886.695,0.0,8.4842,4,108,872
+motor/S_post_s42,motor imagery,S_post_s42,False,METIS graph,Hilbert,1268.234,0.0,12.524,4,108,674
+motor/S_post_s42,motor imagery,S_post_s42,False,METIS graph,Hilbert + swaps,1268.234,0.0,12.524,4,108,674
+motor/S_post_s42,motor imagery,S_post_s42,False,METIS graph,annealing,1268.234,0.0,12.524,4,108,674
+motor/S_post_s42,motor imagery,S_post_s42,False,METIS graph,long annealing,1268.234,0.0,12.524,4,108,674
+motor/S_post_s42,motor imagery,S_post_s42,False,METIS graph,random best,1268.234,0.0,12.524,4,108,674
+motor/S_post_s42,motor imagery,S_post_s42,False,METIS graph,row,1271.0401,0.0,12.524,4,108,674
+motor/S_post_s42,motor imagery,S_post_s42,False,greedy overlap,Hilbert,1776.6361,0.0,13.8565,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,greedy overlap,Hilbert + swaps,908.2916,0.0,13.8565,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,greedy overlap,annealing,908.2916,0.0,13.8565,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,greedy overlap,long annealing,908.2916,0.0,13.8565,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,greedy overlap,random best,908.2916,0.0,13.8565,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,greedy overlap,row,1699.0001,0.0,13.8565,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,layer-aware,Hilbert,1684.1297,0.0,13.9643,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,layer-aware,Hilbert + swaps,915.3599,0.0,13.9643,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,layer-aware,annealing,915.3599,0.0,13.9643,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,layer-aware,long annealing,915.3599,0.0,13.9643,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,layer-aware,random best,915.3599,0.0,13.9643,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,layer-aware,row,1819.4235,0.0,13.9643,4,64,704
+motor/S_post_s42,motor imagery,S_post_s42,False,naive,Hilbert,1680.298,0.0,15.0096,4,108,704
+motor/S_post_s42,motor imagery,S_post_s42,False,naive,Hilbert + swaps,1315.0052,0.0,15.0096,4,108,704
+motor/S_post_s42,motor imagery,S_post_s42,False,naive,annealing,1315.0052,0.0,15.0096,4,108,704
+motor/S_post_s42,motor imagery,S_post_s42,False,naive,long annealing,1315.0052,0.0,15.0096,4,108,704
+motor/S_post_s42,motor imagery,S_post_s42,False,naive,random best,1315.0052,0.0,15.0096,4,108,704
+motor/S_post_s42,motor imagery,S_post_s42,False,naive,row,1315.0052,0.0,15.0096,4,108,704
+motor/S_post_s42,motor imagery,S_post_s42,False,random,Hilbert,2671.724,255.3456,25.3279,4,108,612
+motor/S_post_s42,motor imagery,S_post_s42,False,random,Hilbert + swaps,2538.6492,308.4288,25.3279,4,108,612
+motor/S_post_s42,motor imagery,S_post_s42,False,random,annealing,2538.6492,308.4288,25.3279,4,108,612
+motor/S_post_s42,motor imagery,S_post_s42,False,random,long annealing,2538.6492,308.4288,25.3279,4,108,612
+motor/S_post_s42,motor imagery,S_post_s42,False,random,random best,2538.6492,308.4288,25.3279,4,108,612
+motor/S_post_s42,motor imagery,S_post_s42,False,random,row,2590.7785,338.3552,25.3279,4,108,612
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar graph,Hilbert,1136.7788,0.0,11.4713,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar graph,Hilbert + swaps,1136.7788,0.0,11.4713,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar graph,annealing,1136.7788,0.0,11.4713,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar graph,long annealing,1136.7788,0.0,11.4713,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar graph,random best,1136.7788,0.0,11.4713,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar graph,row,1195.7781,0.0,11.4713,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar hyper,Hilbert,839.652,0.0,7.8351,4,108,872
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar hyper,Hilbert + swaps,766.4264,0.0,7.8351,4,108,872
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar hyper,annealing,766.4264,0.0,7.8351,4,108,872
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar hyper,long annealing,766.4264,0.0,7.8351,4,108,872
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar hyper,random best,766.4264,0.0,7.8351,4,108,872
+motor/S_pre_s42,motor imagery,S_pre_s42,False,KaHyPar hyper,row,823.2288,0.0,7.8351,4,108,872
+motor/S_pre_s42,motor imagery,S_pre_s42,False,METIS graph,Hilbert,1154.5134,0.0,11.4636,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,METIS graph,Hilbert + swaps,1142.4583,0.0,11.4636,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,METIS graph,annealing,1142.4583,0.0,11.4636,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,METIS graph,long annealing,1142.4583,0.0,11.4636,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,METIS graph,random best,1142.4583,0.0,11.4636,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,METIS graph,row,1142.4583,0.0,11.4636,4,108,696
+motor/S_pre_s42,motor imagery,S_pre_s42,False,greedy overlap,Hilbert,1821.6944,0.0,15.9128,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,greedy overlap,Hilbert + swaps,1043.0843,0.0,15.9128,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,greedy overlap,annealing,1043.0843,0.0,15.9128,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,greedy overlap,long annealing,1043.0843,0.0,15.9128,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,greedy overlap,random best,1043.0843,0.0,15.9128,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,greedy overlap,row,2177.1503,0.0,15.9128,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,layer-aware,Hilbert,2024.6452,0.0,15.9691,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,layer-aware,Hilbert + swaps,1046.7728,0.0,15.9691,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,layer-aware,annealing,1046.7728,0.0,15.9691,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,layer-aware,long annealing,1046.7728,0.0,15.9691,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,layer-aware,random best,1046.7728,0.0,15.9691,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,layer-aware,row,1980.5203,0.0,15.9691,4,64,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,naive,Hilbert,1773.7761,0.0,17.136,4,108,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,naive,Hilbert + swaps,1437.9813,0.0,17.136,4,108,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,naive,annealing,1437.9813,0.0,17.136,4,108,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,naive,long annealing,1437.9813,0.0,17.136,4,108,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,naive,random best,1437.9813,0.0,17.136,4,108,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,naive,row,1437.9813,0.0,17.136,4,108,704
+motor/S_pre_s42,motor imagery,S_pre_s42,False,random,Hilbert,3128.9334,263.644,29.53,4,108,612
+motor/S_pre_s42,motor imagery,S_pre_s42,False,random,Hilbert + swaps,2912.7252,456.1641,29.53,4,108,612
+motor/S_pre_s42,motor imagery,S_pre_s42,False,random,annealing,2912.7252,456.1641,29.53,4,108,612
+motor/S_pre_s42,motor imagery,S_pre_s42,False,random,long annealing,2912.7252,456.1641,29.53,4,108,612
+motor/S_pre_s42,motor imagery,S_pre_s42,False,random,random best,2912.7252,456.1641,29.53,4,108,612
+motor/S_pre_s42,motor imagery,S_pre_s42,False,random,row,3015.4716,534.6557,29.53,4,108,612
+seizure/L_dense,seizure,L_dense,True,KaHyPar graph,Hilbert,79889.2948,0.0,367.0452,14,352,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar graph,Hilbert + swaps,67016.0812,112.3889,367.0452,14,352,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar graph,annealing,66951.6013,1377.6447,367.0452,14,352,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar graph,long annealing,65028.0886,205.525,367.0452,14,352,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar graph,random best,81149.7384,2352.2214,367.0452,14,352,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar graph,row,84688.3426,0.0,367.0452,14,352,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar hyper,Hilbert,50650.1892,0.0,204.7665,14,128,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar hyper,Hilbert + swaps,36440.6755,1083.0125,204.7665,14,128,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar hyper,annealing,35550.7468,831.2515,204.7665,14,128,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar hyper,long annealing,34211.0773,59.12,204.7665,14,128,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar hyper,random best,45259.396,1074.6454,204.7665,14,128,4096
+seizure/L_dense,seizure,L_dense,True,KaHyPar hyper,row,55920.5902,0.0,204.7665,14,128,4096
+seizure/L_dense,seizure,L_dense,True,METIS graph,Hilbert,233629.4478,0.0,728.7731,14,384,3584
+seizure/L_dense,seizure,L_dense,True,METIS graph,Hilbert + swaps,182014.3672,2098.5665,728.7731,14,384,3584
+seizure/L_dense,seizure,L_dense,True,METIS graph,annealing,176942.541,268.8485,728.7731,14,384,3584
+seizure/L_dense,seizure,L_dense,True,METIS graph,long annealing,176409.4585,105.2894,728.7731,14,384,3584
+seizure/L_dense,seizure,L_dense,True,METIS graph,random best,195003.7718,1701.8859,728.7731,14,384,3584
+seizure/L_dense,seizure,L_dense,True,METIS graph,row,239198.6104,0.0,728.7731,14,384,3584
+seizure/L_dense,seizure,L_dense,True,greedy overlap,Hilbert,46408.1482,0.0,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,greedy overlap,Hilbert + swaps,33404.4672,526.3847,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,greedy overlap,annealing,34683.3304,556.7466,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,greedy overlap,long annealing,33089.687,212.5891,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,greedy overlap,random best,43417.3651,835.6112,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,greedy overlap,row,45576.0694,0.0,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,layer-aware,Hilbert,40749.1421,0.0,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,layer-aware,Hilbert + swaps,34821.2609,879.9764,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,layer-aware,annealing,34450.1922,732.0468,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,layer-aware,long annealing,33312.9598,326.7974,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,layer-aware,random best,43162.0465,1133.7208,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,layer-aware,row,43583.617,0.0,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,naive,Hilbert,40749.1421,0.0,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,naive,Hilbert + swaps,34821.2609,879.9764,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,naive,annealing,34450.1922,732.0468,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,naive,long annealing,33312.9598,326.7974,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,naive,random best,43162.0465,1133.7208,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,naive,row,43583.617,0.0,197.4679,14,128,4096
+seizure/L_dense,seizure,L_dense,True,random,Hilbert,297652.4403,6299.4761,924.5536,14,416,3392
+seizure/L_dense,seizure,L_dense,True,random,Hilbert + swaps,256021.1894,8806.2611,924.5536,14,416,3392
+seizure/L_dense,seizure,L_dense,True,random,annealing,250157.5488,6747.7299,924.5536,14,416,3392
+seizure/L_dense,seizure,L_dense,True,random,long annealing,249555.4825,7067.0084,924.5536,14,416,3392
+seizure/L_dense,seizure,L_dense,True,random,random best,258958.4305,6578.0099,924.5536,14,416,3392
+seizure/L_dense,seizure,L_dense,True,random,row,281383.6666,7000.5112,924.5536,14,416,3392
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar graph,Hilbert,48030.4888,0.0,194.0676,14,211,402
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar graph,Hilbert + swaps,37178.1717,629.6076,194.0676,14,211,402
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar graph,annealing,37383.5125,521.5691,194.0676,14,211,402
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar graph,long annealing,36524.2376,364.2045,194.0676,14,211,402
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar graph,random best,43986.4511,699.3657,194.0676,14,211,402
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar graph,row,54993.914,0.0,194.0676,14,211,402
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar hyper,Hilbert,32555.4659,0.0,129.5263,14,144,416
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar hyper,Hilbert + swaps,23790.008,762.1318,129.5263,14,144,416
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar hyper,annealing,22761.3139,539.331,129.5263,14,144,416
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar hyper,long annealing,22299.9638,330.5588,129.5263,14,144,416
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar hyper,random best,29046.9758,365.2497,129.5263,14,144,416
+seizure/L_sparse,seizure,L_sparse,False,KaHyPar hyper,row,35069.5602,0.0,129.5263,14,144,416
+seizure/L_sparse,seizure,L_sparse,False,METIS graph,Hilbert,111413.8331,0.0,347.2051,14,196,301
+seizure/L_sparse,seizure,L_sparse,False,METIS graph,Hilbert + swaps,97190.904,847.684,347.2051,14,196,301
+seizure/L_sparse,seizure,L_sparse,False,METIS graph,annealing,92785.9019,465.0568,347.2051,14,196,301
+seizure/L_sparse,seizure,L_sparse,False,METIS graph,long annealing,92145.8594,186.6751,347.2051,14,196,301
+seizure/L_sparse,seizure,L_sparse,False,METIS graph,random best,99840.3075,552.555,347.2051,14,196,301
+seizure/L_sparse,seizure,L_sparse,False,METIS graph,row,110323.1495,0.0,347.2051,14,196,301
+seizure/L_sparse,seizure,L_sparse,False,greedy overlap,Hilbert,34658.864,0.0,149.86,14,123,416
+seizure/L_sparse,seizure,L_sparse,False,greedy overlap,Hilbert + swaps,24689.245,1098.0515,149.86,14,123,416
+seizure/L_sparse,seizure,L_sparse,False,greedy overlap,annealing,25457.3001,1059.3945,149.86,14,123,416
+seizure/L_sparse,seizure,L_sparse,False,greedy overlap,long annealing,23886.441,284.8541,149.86,14,123,416
+seizure/L_sparse,seizure,L_sparse,False,greedy overlap,random best,32453.9474,577.306,149.86,14,123,416
+seizure/L_sparse,seizure,L_sparse,False,greedy overlap,row,36716.6145,0.0,149.86,14,123,416
+seizure/L_sparse,seizure,L_sparse,False,layer-aware,Hilbert,32125.4454,0.0,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,layer-aware,Hilbert + swaps,27751.159,1289.4966,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,layer-aware,annealing,26486.8611,578.7382,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,layer-aware,long annealing,26057.9999,362.1569,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,layer-aware,random best,33667.8564,1497.5975,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,layer-aware,row,33864.6595,0.0,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,naive,Hilbert,32125.4454,0.0,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,naive,Hilbert + swaps,27751.159,1289.4966,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,naive,annealing,26486.8611,578.7382,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,naive,long annealing,26057.9999,362.1569,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,naive,random best,33667.8564,1497.5975,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,naive,row,33864.6595,0.0,158.3895,14,125,416
+seizure/L_sparse,seizure,L_sparse,False,random,Hilbert,112840.542,4562.2291,342.6117,14,217,340
+seizure/L_sparse,seizure,L_sparse,False,random,Hilbert + swaps,88399.2555,1438.9633,342.6117,14,217,340
+seizure/L_sparse,seizure,L_sparse,False,random,annealing,86030.6701,387.5846,342.6117,14,217,340
+seizure/L_sparse,seizure,L_sparse,False,random,long annealing,85476.0001,655.5157,342.6117,14,217,340
+seizure/L_sparse,seizure,L_sparse,False,random,random best,91877.4737,1016.0653,342.6117,14,217,340
+seizure/L_sparse,seizure,L_sparse,False,random,row,102044.7232,2580.0584,342.6117,14,217,340
+seizure/M_dense,seizure,M_dense,True,KaHyPar graph,Hilbert,2018.2512,0.0,16.4957,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar graph,Hilbert + swaps,1587.0903,0.0,16.4957,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar graph,annealing,1587.0903,0.0,16.4957,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar graph,long annealing,1587.0903,0.0,16.4957,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar graph,random best,1595.984,10.8926,16.4957,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar graph,row,4636.1227,0.0,16.4957,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar hyper,Hilbert,1747.3904,0.0,13.8551,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar hyper,Hilbert + swaps,1474.8078,27.0899,13.8551,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar hyper,annealing,1420.6279,0.0,13.8551,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar hyper,long annealing,1420.6279,0.0,13.8551,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar hyper,random best,1511.0526,42.1008,13.8551,5,144,2000
+seizure/M_dense,seizure,M_dense,True,KaHyPar hyper,row,4277.744,0.0,13.8551,5,144,2000
+seizure/M_dense,seizure,M_dense,True,METIS graph,Hilbert,2445.1576,0.0,21.1277,5,144,2000
+seizure/M_dense,seizure,M_dense,True,METIS graph,Hilbert + swaps,2301.9344,0.0,21.1277,5,144,2000
+seizure/M_dense,seizure,M_dense,True,METIS graph,annealing,2134.5952,0.0,21.1277,5,144,2000
+seizure/M_dense,seizure,M_dense,True,METIS graph,long annealing,2134.5952,0.0,21.1277,5,144,2000
+seizure/M_dense,seizure,M_dense,True,METIS graph,random best,2316.1479,156.5384,21.1277,5,144,2000
+seizure/M_dense,seizure,M_dense,True,METIS graph,row,6144.4007,0.0,21.1277,5,144,2000
+seizure/M_dense,seizure,M_dense,True,greedy overlap,Hilbert,2374.6684,0.0,21.5137,5,64,2048
+seizure/M_dense,seizure,M_dense,True,greedy overlap,Hilbert + swaps,1860.3927,296.5058,21.5137,5,64,2048
+seizure/M_dense,seizure,M_dense,True,greedy overlap,annealing,1618.2967,0.0,21.5137,5,64,2048
+seizure/M_dense,seizure,M_dense,True,greedy overlap,long annealing,1618.2967,0.0,21.5137,5,64,2048
+seizure/M_dense,seizure,M_dense,True,greedy overlap,random best,2037.7888,48.4803,21.5137,5,64,2048
+seizure/M_dense,seizure,M_dense,True,greedy overlap,row,2482.9695,0.0,21.5137,5,64,2048
+seizure/M_dense,seizure,M_dense,True,layer-aware,Hilbert,2354.6405,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,layer-aware,Hilbert + swaps,1637.2943,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,layer-aware,annealing,1637.2943,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,layer-aware,long annealing,1637.2943,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,layer-aware,random best,1737.8097,201.0309,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,layer-aware,row,6908.5031,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,naive,Hilbert,2354.6405,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,naive,Hilbert + swaps,1637.2943,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,naive,annealing,1637.2943,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,naive,long annealing,1637.2943,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,naive,random best,1737.8097,201.0309,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,naive,row,6908.5031,0.0,18.3352,5,80,2048
+seizure/M_dense,seizure,M_dense,True,random,Hilbert,7608.8628,647.0069,58.2174,5,144,1408
+seizure/M_dense,seizure,M_dense,True,random,Hilbert + swaps,7264.7466,547.8044,58.2174,5,144,1408
+seizure/M_dense,seizure,M_dense,True,random,annealing,7264.7466,547.8044,58.2174,5,144,1408
+seizure/M_dense,seizure,M_dense,True,random,long annealing,7264.7466,547.8044,58.2174,5,144,1408
+seizure/M_dense,seizure,M_dense,True,random,random best,7334.4769,588.1795,58.2174,5,144,1408
+seizure/M_dense,seizure,M_dense,True,random,row,11235.7718,1014.3686,58.2174,5,144,1408
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar graph,Hilbert,672.8178,0.0,6.5041,5,99,166
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar graph,Hilbert + swaps,612.4859,0.0,6.5041,5,99,166
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar graph,annealing,612.4859,0.0,6.5041,5,99,166
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar graph,long annealing,612.4859,0.0,6.5041,5,99,166
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar graph,random best,622.444,9.2152,6.5041,5,99,166
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar graph,row,2081.0995,0.0,6.5041,5,99,166
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar hyper,Hilbert,717.7923,0.0,5.97,5,106,190
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar hyper,Hilbert + swaps,551.2987,10.3412,5.97,5,106,190
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar hyper,annealing,538.6335,0.0,5.97,5,106,190
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar hyper,long annealing,538.6335,0.0,5.97,5,106,190
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar hyper,random best,562.3002,12.5675,5.97,5,106,190
+seizure/M_sparse,seizure,M_sparse,False,KaHyPar hyper,row,2388.1318,0.0,5.97,5,106,190
+seizure/M_sparse,seizure,M_sparse,False,METIS graph,Hilbert,1255.3443,0.0,7.4495,5,93,148
+seizure/M_sparse,seizure,M_sparse,False,METIS graph,Hilbert + swaps,771.5056,5.5432,7.4495,5,93,148
+seizure/M_sparse,seizure,M_sparse,False,METIS graph,annealing,764.7167,0.0,7.4495,5,93,148
+seizure/M_sparse,seizure,M_sparse,False,METIS graph,long annealing,764.7167,0.0,7.4495,5,93,148
+seizure/M_sparse,seizure,M_sparse,False,METIS graph,random best,792.0423,18.1566,7.4495,5,93,148
+seizure/M_sparse,seizure,M_sparse,False,METIS graph,row,2155.5371,0.0,7.4495,5,93,148
+seizure/M_sparse,seizure,M_sparse,False,greedy overlap,Hilbert,2395.1659,0.0,15.7796,5,62,192
+seizure/M_sparse,seizure,M_sparse,False,greedy overlap,Hilbert + swaps,1367.242,127.472,15.7796,5,62,192
+seizure/M_sparse,seizure,M_sparse,False,greedy overlap,annealing,1211.1213,0.0,15.7796,5,62,192
+seizure/M_sparse,seizure,M_sparse,False,greedy overlap,long annealing,1211.1213,0.0,15.7796,5,62,192
+seizure/M_sparse,seizure,M_sparse,False,greedy overlap,random best,1421.4245,198.1686,15.7796,5,62,192
+seizure/M_sparse,seizure,M_sparse,False,greedy overlap,row,2059.701,0.0,15.7796,5,62,192
+seizure/M_sparse,seizure,M_sparse,False,layer-aware,Hilbert,1791.7804,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,layer-aware,Hilbert + swaps,1269.4534,0.5757,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,layer-aware,annealing,1268.302,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,layer-aware,long annealing,1268.302,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,layer-aware,random best,1344.2363,54.9576,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,layer-aware,row,4557.6911,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,naive,Hilbert,1791.7804,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,naive,Hilbert + swaps,1269.4534,0.5757,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,naive,annealing,1268.302,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,naive,long annealing,1268.302,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,naive,random best,1344.2363,54.9576,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,naive,row,4557.6911,0.0,13.5708,5,69,192
+seizure/M_sparse,seizure,M_sparse,False,random,Hilbert,2739.6132,163.4193,20.8357,5,87,142
+seizure/M_sparse,seizure,M_sparse,False,random,Hilbert + swaps,2527.2931,87.9993,20.8357,5,87,142
+seizure/M_sparse,seizure,M_sparse,False,random,annealing,2490.1026,93.083,20.8357,5,87,142
+seizure/M_sparse,seizure,M_sparse,False,random,long annealing,2490.1026,93.083,20.8357,5,87,142
+seizure/M_sparse,seizure,M_sparse,False,random,random best,2580.6745,119.2323,20.8357,5,87,142
+seizure/M_sparse,seizure,M_sparse,False,random,row,4038.9433,368.8869,20.8357,5,87,142
+seizure/S_dense,seizure,S_dense,True,KaHyPar graph,Hilbert,17.0775,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar graph,Hilbert + swaps,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar graph,annealing,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar graph,long annealing,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar graph,random best,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar graph,row,48.1483,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar hyper,Hilbert,17.0775,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar hyper,Hilbert + swaps,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar hyper,annealing,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar hyper,long annealing,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar hyper,random best,16.0186,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,KaHyPar hyper,row,48.1483,0.0,0.2444,3,72,520
+seizure/S_dense,seizure,S_dense,True,METIS graph,Hilbert,283.0095,0.0,4.1956,3,72,456
+seizure/S_dense,seizure,S_dense,True,METIS graph,Hilbert + swaps,283.0095,0.0,4.1956,3,72,456
+seizure/S_dense,seizure,S_dense,True,METIS graph,annealing,283.0095,0.0,4.1956,3,72,456
+seizure/S_dense,seizure,S_dense,True,METIS graph,long annealing,283.0095,0.0,4.1956,3,72,456
+seizure/S_dense,seizure,S_dense,True,METIS graph,random best,283.0095,0.0,4.1956,3,72,456
+seizure/S_dense,seizure,S_dense,True,METIS graph,row,830.1772,0.0,4.1956,3,72,456
+seizure/S_dense,seizure,S_dense,True,greedy overlap,Hilbert,688.7785,0.0,5.2538,3,64,512
+seizure/S_dense,seizure,S_dense,True,greedy overlap,Hilbert + swaps,344.3846,0.0,5.2538,3,64,512
+seizure/S_dense,seizure,S_dense,True,greedy overlap,annealing,344.3846,0.0,5.2538,3,64,512
+seizure/S_dense,seizure,S_dense,True,greedy overlap,long annealing,344.3846,0.0,5.2538,3,64,512
+seizure/S_dense,seizure,S_dense,True,greedy overlap,random best,344.3846,0.0,5.2538,3,64,512
+seizure/S_dense,seizure,S_dense,True,greedy overlap,row,344.3846,0.0,5.2538,3,64,512
+seizure/S_dense,seizure,S_dense,True,layer-aware,Hilbert,501.6,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,layer-aware,Hilbert + swaps,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,layer-aware,annealing,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,layer-aware,long annealing,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,layer-aware,random best,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,layer-aware,row,501.6,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,naive,Hilbert,501.6,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,naive,Hilbert + swaps,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,naive,annealing,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,naive,long annealing,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,naive,random best,262.2,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,naive,row,501.6,0.0,4.0,3,72,520
+seizure/S_dense,seizure,S_dense,True,random,Hilbert,602.8625,256.0115,7.1828,3,72,448
+seizure/S_dense,seizure,S_dense,True,random,Hilbert + swaps,592.0655,242.785,7.1828,3,72,448
+seizure/S_dense,seizure,S_dense,True,random,annealing,592.0655,242.785,7.1828,3,72,448
+seizure/S_dense,seizure,S_dense,True,random,long annealing,592.0655,242.785,7.1828,3,72,448
+seizure/S_dense,seizure,S_dense,True,random,random best,592.0655,242.785,7.1828,3,72,448
+seizure/S_dense,seizure,S_dense,True,random,row,592.0655,242.785,7.1828,3,72,448

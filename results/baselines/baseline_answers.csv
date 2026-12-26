@@ -1,0 +1,20 @@
+question,group,placer,median_gain,wins,losses,networks,answer,main
+Q1. Does the hypergraph model beat the plain graph?,all 14 networks,long annealing,41.712,13.0,0.0,14.0,YES,True
+Q1. Does the hypergraph model beat the plain graph?,all 14 networks,Hilbert + swaps,38.66,13.0,0.0,14.0,YES,False
+Q1. Does the hypergraph model beat the plain graph?,dense only,long annealing,36.964,5.0,0.0,6.0,YES,False
+Q1. Does the hypergraph model beat the plain graph?,dense only,Hilbert + swaps,35.38,5.0,0.0,6.0,YES,False
+Q1. Does the hypergraph model beat the plain graph?,sparse only,long annealing,45.06,8.0,0.0,8.0,YES,False
+Q1. Does the hypergraph model beat the plain graph?,sparse only,Hilbert + swaps,43.159,8.0,0.0,8.0,YES,False
+Q2. Is the greedy overlap method holding the idea back?,all 14 networks,long annealing,7.982,11.0,3.0,14.0,YES,True
+Q2. Is the greedy overlap method holding the idea back?,all 14 networks,Hilbert + swaps,8.291,9.0,2.0,14.0,YES,False
+Q2. Is the greedy overlap method holding the idea back?,dense only,long annealing,7.15,4.0,2.0,6.0,YES,False
+Q2. Is the greedy overlap method holding the idea back?,dense only,Hilbert + swaps,5.818,3.0,1.0,6.0,YES,False
+Q2. Is the greedy overlap method holding the idea back?,sparse only,long annealing,7.982,7.0,1.0,8.0,YES,False
+Q2. Is the greedy overlap method holding the idea back?,sparse only,Hilbert + swaps,8.291,6.0,1.0,8.0,YES,False
+Q3. Does the best hypergraph tool beat the simple rule?,all 14 networks,long annealing,10.632,11.0,3.0,14.0,YES,True
+Q3. Does the best hypergraph tool beat the simple rule?,all 14 networks,Hilbert + swaps,9.973,10.0,1.0,14.0,YES,False
+Q3. Does the best hypergraph tool beat the simple rule?,dense only,long annealing,7.276,4.0,2.0,6.0,YES,False
+Q3. Does the best hypergraph tool beat the simple rule?,dense only,Hilbert + swaps,5.66,3.0,0.0,6.0,YES,False
+Q3. Does the best hypergraph tool beat the simple rule?,sparse only,long annealing,11.966,7.0,1.0,8.0,YES,False
+Q3. Does the best hypergraph tool beat the simple rule?,sparse only,Hilbert + swaps,12.148,7.0,1.0,8.0,YES,False
+Q4. Is Hilbert + swaps good enough?,all,Hilbert + swaps,-3.994,,,,NO,True
